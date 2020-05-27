@@ -729,6 +729,7 @@ void ILI9327_Pixel(uint16_t color){
 
 void ILI9327_Char(char c, int x, int y)
 {
+	if(c >= cfont.offset + cfont.numchars) return;
 	char colorH;
 	uint16_t temp;
 
